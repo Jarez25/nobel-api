@@ -1,0 +1,46 @@
+# Entorno virtual
+env/
+venv/
+ENV/
+.venv/
+
+# Archivos de entorno y configuración sensible
+.env
+*.env
+.env.*
+
+# Archivos de Python compilados
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.egg
+
+# Archivos temporales
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos de VS Code
+.vscode/
+*.code-workspace
+
+# Archivos de pruebas
+.coverage
+pytest_cache/
+htmlcov/
+
+# Archivos de despliegue
+*.tar.gz
+*.zip
+
+# Configuración de Docker (si usas en el futuro)
+docker-compose.override.yml
